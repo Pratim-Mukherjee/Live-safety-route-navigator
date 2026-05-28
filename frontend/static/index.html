@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>India Safety Navigator</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>India Safety Navigator</h1>
+      <p>Live location-based safety scoring and route awareness.</p>
+    </header>
+    <main>
+      <section class="status-panel">
+        <button id="trackButton">Start tracking</button>
+        <div id="status">Waiting for device location...</div>
+      </section>
+      <section class="details-panel">
+        <pre id="result"></pre>
+      </section>
+    </main>
+  </div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
