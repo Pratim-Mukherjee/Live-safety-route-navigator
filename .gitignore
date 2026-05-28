@@ -6,3 +6,6 @@ __pycache__/
 ngrok.log
 *.db
 *.sqlite
+venv/
+__pycache__/
+*.pyc
